@@ -8,7 +8,7 @@
 ![인식결과화면](https://user-images.githubusercontent.com/97003068/165908126-2e693bc4-a759-485f-85bf-c60a66acd7ad.png)
 
 ## 레시피 페이지
-![레시피페이지](https://user-images.githubusercontent.com/97003068/165908153-5b1fd6fe-ed77-4a33-907d-29759a00f474.png)
+![레시피페이지](https://user-images.githubusercontent.com/97003068/166200870-628baabd-e543-4c0c-829f-731ee315d3ec.png)
 
 ## 인식결과화면
 ![인식결과화면](https://user-images.githubusercontent.com/97003068/165908175-b21c0fbe-bf92-46ff-8cba-4131716ec4c7.png)
@@ -17,7 +17,8 @@
 ![로그인](https://user-images.githubusercontent.com/97003068/165908205-1e1cdb6f-f7dc-4c95-b7c2-559a46e69135.png)
 
 ## 회원가입 페이지
-![회원가입](https://user-images.githubusercontent.com/97003068/165908219-648fc7e6-f860-4e76-a2d8-9e54c531443c.png)
+![회원가입](https://user-images.githubusercontent.com/97003068/166200951-3f0cee38-e690-4e15-b342-fb64e0117023.png)
+
 
 
 
