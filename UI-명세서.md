@@ -10,14 +10,15 @@
 ## 레시피 페이지
 ![레시피페이지](https://user-images.githubusercontent.com/97003068/166200870-628baabd-e543-4c0c-829f-731ee315d3ec.png)
 
-## 인식결과화면
-![인식결과화면](https://user-images.githubusercontent.com/97003068/165908175-b21c0fbe-bf92-46ff-8cba-4131716ec4c7.png)
 
 ## 로그인 페이지
 ![로그인](https://user-images.githubusercontent.com/97003068/165908205-1e1cdb6f-f7dc-4c95-b7c2-559a46e69135.png)
 
 ## 회원가입 페이지
 ![회원가입](https://user-images.githubusercontent.com/97003068/166200951-3f0cee38-e690-4e15-b342-fb64e0117023.png)
+
+## 회원정보-대시보드
+![회원정보-대시보드](https://user-images.githubusercontent.com/97003068/171124073-733907d7-4460-47a7-9762-c51604636847.png)
 
 
 
